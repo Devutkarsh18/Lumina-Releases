@@ -1,5 +1,5 @@
 {
-  "app_enabled": false,
+  "app_enabled": true,
   "maintenance_title": "Lumina Under Maintenance",
   "maintenance_message": "We are upgrading our servers. Please check back shortly.",
   "min_version_code": 1,
