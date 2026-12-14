@@ -1,1 +1,10 @@
+{
+  "app_enabled": true,
+  "maintenance_title": "Lumina Under Maintenance",
+  "maintenance_message": "We are upgrading our servers. Please check back shortly.",
+  "min_version_code": 1,
+  "latest_version_name": "1.0.0",
+  "update_url": "https://github.com/Devutkarsh18/Lumina-Releases/releases/latest",
+  "announcement": ""
+}
 
