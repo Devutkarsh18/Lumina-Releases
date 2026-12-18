@@ -1,12 +1,12 @@
 {
   "app_enabled": false,
   "v2_enabled": true,
-  "maintenance_title": "Update Required (v2.0.0)",
-  "maintenance_message": "This version is no longer supported. Please install Lumina v2.0.0 from: https://github.com/Devutkarsh18/Lumina-Releases/releases/latest",
-  "min_version_code": 2,
+  "maintenance_title": "Update Required (v2.0.1)",
+  "maintenance_message": "This version is no longer supported. Please download Lumina v2.0.1 from: github.com/Devutkarsh18/Lumina-Releases/releases/latest",
+  "min_version_code": 3,
   "latest_version_name": "2.0.1",
   "update_url": "https://github.com/Devutkarsh18/Lumina-Releases/releases/latest",
-  "apk_download_url": "https://github.com/Devutkarsh18/Lumina-Releases/releases/download/v2.0.0/Lumina.v2.0.0.apk",
+  "apk_download_url": "https://github.com/Devutkarsh18/Lumina-Releases/releases/download/v2.0.1/Lumina.v2.0.1.apk",
   "announcement": "⚠️ Thankyou for trusting us, We insure your data should not travel through third-party servers,
   ~RG UTKARSH ❤️"
 }
